@@ -1,0 +1,466 @@
+{
+  "freshFoods": [
+    {
+      "name": "사과",
+      "calories": 52,
+      "keywords": [
+        "apple",
+        "사과",
+        "fuji apple"
+      ]
+    },
+    {
+      "name": "바나나",
+      "calories": 89,
+      "keywords": [
+        "banana",
+        "바나나"
+      ]
+    },
+    {
+      "name": "오렌지",
+      "calories": 47,
+      "keywords": [
+        "orange",
+        "오렌지"
+      ]
+    },
+    {
+      "name": "딸기",
+      "calories": 32,
+      "keywords": [
+        "strawberry",
+        "딸기"
+      ]
+    },
+    {
+      "name": "토마토",
+      "calories": 18,
+      "keywords": [
+        "tomato",
+        "토마토"
+      ]
+    },
+    {
+      "name": "샐러드",
+      "calories": 33,
+      "keywords": [
+        "salad",
+        "샐러드",
+        "vegetable"
+      ]
+    },
+    {
+      "name": "김밥",
+      "calories": 180,
+      "keywords": [
+        "gimbap",
+        "김밥",
+        "kimbap"
+      ]
+    },
+    {
+      "name": "비빔밥",
+      "calories": 140,
+      "keywords": [
+        "bibimbap",
+        "비빔밥"
+      ]
+    },
+    {
+      "name": "피자",
+      "calories": 266,
+      "keywords": [
+        "pizza",
+        "피자"
+      ]
+    },
+    {
+      "name": "햄버거",
+      "calories": 295,
+      "keywords": [
+        "burger",
+        "hamburger",
+        "햄버거"
+      ]
+    },
+    {
+      "name": "치킨",
+      "calories": 239,
+      "keywords": [
+        "fried chicken",
+        "chicken",
+        "치킨"
+      ]
+    },
+    {
+      "name": "라면",
+      "calories": 440,
+      "keywords": [
+        "ramen",
+        "noodle",
+        "라면"
+      ]
+    },
+    {
+      "name": "포도",
+      "calories": 69,
+      "keywords": [
+        "grape",
+        "포도"
+      ]
+    },
+    {
+      "name": "수박",
+      "calories": 30,
+      "keywords": [
+        "watermelon",
+        "수박"
+      ]
+    },
+    {
+      "name": "파인애플",
+      "calories": 50,
+      "keywords": [
+        "pineapple",
+        "파인애플"
+      ]
+    },
+    {
+      "name": "복숭아",
+      "calories": 39,
+      "keywords": [
+        "peach",
+        "복숭아"
+      ]
+    },
+    {
+      "name": "배",
+      "calories": 57,
+      "keywords": [
+        "pear",
+        "배"
+      ]
+    },
+    {
+      "name": "감",
+      "calories": 70,
+      "keywords": [
+        "persimmon",
+        "감"
+      ]
+    },
+    {
+      "name": "키위",
+      "calories": 61,
+      "keywords": [
+        "kiwi",
+        "키위"
+      ]
+    },
+    {
+      "name": "망고",
+      "calories": 60,
+      "keywords": [
+        "mango",
+        "망고"
+      ]
+    },
+    {
+      "name": "블루베리",
+      "calories": 57,
+      "keywords": [
+        "blueberry",
+        "블루베리"
+      ]
+    },
+    {
+      "name": "체리",
+      "calories": 63,
+      "keywords": [
+        "cherry",
+        "체리"
+      ]
+    },
+    {
+      "name": "아보카도",
+      "calories": 160,
+      "keywords": [
+        "avocado",
+        "아보카도"
+      ]
+    },
+    {
+      "name": "브로콜리",
+      "calories": 34,
+      "keywords": [
+        "broccoli",
+        "브로콜리"
+      ]
+    },
+    {
+      "name": "양상추",
+      "calories": 15,
+      "keywords": [
+        "lettuce",
+        "양상추"
+      ]
+    },
+    {
+      "name": "오이",
+      "calories": 16,
+      "keywords": [
+        "cucumber",
+        "오이"
+      ]
+    },
+    {
+      "name": "당근",
+      "calories": 41,
+      "keywords": [
+        "carrot",
+        "당근"
+      ]
+    },
+    {
+      "name": "양파",
+      "calories": 40,
+      "keywords": [
+        "onion",
+        "양파"
+      ]
+    },
+    {
+      "name": "감자",
+      "calories": 77,
+      "keywords": [
+        "potato",
+        "감자"
+      ]
+    },
+    {
+      "name": "고구마",
+      "calories": 86,
+      "keywords": [
+        "sweet potato",
+        "고구마"
+      ]
+    },
+    {
+      "name": "옥수수",
+      "calories": 96,
+      "keywords": [
+        "corn",
+        "옥수수"
+      ]
+    },
+    {
+      "name": "가지",
+      "calories": 25,
+      "keywords": [
+        "eggplant",
+        "가지"
+      ]
+    },
+    {
+      "name": "버섯",
+      "calories": 22,
+      "keywords": [
+        "mushroom",
+        "버섯"
+      ]
+    },
+    {
+      "name": "애호박",
+      "calories": 17,
+      "keywords": [
+        "zucchini",
+        "애호박"
+      ]
+    },
+    {
+      "name": "시금치",
+      "calories": 23,
+      "keywords": [
+        "spinach",
+        "시금치"
+      ]
+    },
+    {
+      "name": "케일",
+      "calories": 35,
+      "keywords": [
+        "kale",
+        "케일"
+      ]
+    },
+    {
+      "name": "두부",
+      "calories": 76,
+      "keywords": [
+        "tofu",
+        "두부"
+      ]
+    },
+    {
+      "name": "계란말이",
+      "calories": 154,
+      "keywords": [
+        "rolled omelette",
+        "계란말이"
+      ]
+    },
+    {
+      "name": "계란프라이",
+      "calories": 196,
+      "keywords": [
+        "fried egg",
+        "계란프라이"
+      ]
+    },
+    {
+      "name": "닭가슴살",
+      "calories": 165,
+      "keywords": [
+        "chicken breast",
+        "닭가슴살"
+      ]
+    },
+    {
+      "name": "연어구이",
+      "calories": 208,
+      "keywords": [
+        "grilled salmon",
+        "연어구이"
+      ]
+    },
+    {
+      "name": "고등어구이",
+      "calories": 262,
+      "keywords": [
+        "grilled mackerel",
+        "고등어구이"
+      ]
+    },
+    {
+      "name": "소불고기",
+      "calories": 250,
+      "keywords": [
+        "bulgogi",
+        "소불고기"
+      ]
+    },
+    {
+      "name": "제육볶음",
+      "calories": 280,
+      "keywords": [
+        "spicy pork",
+        "제육볶음"
+      ]
+    },
+    {
+      "name": "된장찌개",
+      "calories": 90,
+      "keywords": [
+        "doenjang stew",
+        "된장찌개"
+      ]
+    },
+    {
+      "name": "김치찌개",
+      "calories": 95,
+      "keywords": [
+        "kimchi stew",
+        "김치찌개"
+      ]
+    },
+    {
+      "name": "순두부찌개",
+      "calories": 85,
+      "keywords": [
+        "soft tofu stew",
+        "순두부찌개"
+      ]
+    },
+    {
+      "name": "잡채",
+      "calories": 180,
+      "keywords": [
+        "japchae",
+        "잡채"
+      ]
+    },
+    {
+      "name": "떡볶이",
+      "calories": 210,
+      "keywords": [
+        "tteokbokki",
+        "떡볶이"
+      ]
+    },
+    {
+      "name": "떡국",
+      "calories": 160,
+      "keywords": [
+        "rice cake soup",
+        "떡국"
+      ]
+    },
+    {
+      "name": "우동",
+      "calories": 130,
+      "keywords": [
+        "udon",
+        "우동"
+      ]
+    },
+    {
+      "name": "냉면",
+      "calories": 135,
+      "keywords": [
+        "naengmyeon",
+        "냉면"
+      ]
+    },
+    {
+      "name": "돈까스",
+      "calories": 260,
+      "keywords": [
+        "pork cutlet",
+        "돈까스"
+      ]
+    },
+    {
+      "name": "오므라이스",
+      "calories": 190,
+      "keywords": [
+        "omelet rice",
+        "오므라이스"
+      ]
+    },
+    {
+      "name": "볶음밥",
+      "calories": 185,
+      "keywords": [
+        "fried rice",
+        "볶음밥"
+      ]
+    },
+    {
+      "name": "스파게티",
+      "calories": 158,
+      "keywords": [
+        "spaghetti",
+        "스파게티"
+      ]
+    },
+    {
+      "name": "샌드위치",
+      "calories": 230,
+      "keywords": [
+        "sandwich",
+        "샌드위치"
+      ]
+    }
+  ]
+}

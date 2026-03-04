@@ -1,0 +1,565 @@
+{
+  "packagedFoods": [
+    {
+      "barcode": "8899110000015",
+      "name": "신라면",
+      "calories": 500,
+      "keywords": [
+        "신라면",
+        "shin ramyun",
+        "ramyun"
+      ]
+    },
+    {
+      "barcode": "8899110000022",
+      "name": "짜파게티",
+      "calories": 610,
+      "keywords": [
+        "짜파게티",
+        "chapagetti"
+      ]
+    },
+    {
+      "barcode": "8899110000039",
+      "name": "코카콜라 355ml",
+      "calories": 150,
+      "keywords": [
+        "coca cola",
+        "코카콜라",
+        "cola"
+      ]
+    },
+    {
+      "barcode": "8899110000046",
+      "name": "초코파이",
+      "calories": 170,
+      "keywords": [
+        "초코파이",
+        "choco pie"
+      ]
+    },
+    {
+      "barcode": "8899110000053",
+      "name": "포카칩 오리지널",
+      "calories": 330,
+      "keywords": [
+        "포카칩",
+        "potato chip"
+      ]
+    },
+    {
+      "barcode": "8899110000060",
+      "name": "삼각김밥 참치마요",
+      "calories": 220,
+      "keywords": [
+        "삼각김밥",
+        "tuna mayo"
+      ]
+    },
+    {
+      "barcode": "8899110000077",
+      "name": "요거트 드링크",
+      "calories": 130,
+      "keywords": [
+        "yogurt",
+        "요거트",
+        "drinking yogurt"
+      ]
+    },
+    {
+      "barcode": "8899110000084",
+      "name": "새우깡",
+      "calories": 280,
+      "keywords": [
+        "새우깡",
+        "shrimp cracker"
+      ]
+    },
+    {
+      "barcode": "8899110000091",
+      "name": "감자깡",
+      "calories": 290,
+      "keywords": [
+        "감자깡",
+        "potato snack"
+      ]
+    },
+    {
+      "barcode": "8899110000107",
+      "name": "꼬북칩 초코츄러스",
+      "calories": 530,
+      "keywords": [
+        "꼬북칩",
+        "choco churros"
+      ]
+    },
+    {
+      "barcode": "8899110000114",
+      "name": "칙촉",
+      "calories": 505,
+      "keywords": [
+        "칙촉",
+        "choco chip cookie"
+      ]
+    },
+    {
+      "barcode": "8899110000121",
+      "name": "홈런볼",
+      "calories": 515,
+      "keywords": [
+        "홈런볼",
+        "cream puff snack"
+      ]
+    },
+    {
+      "barcode": "8899110000138",
+      "name": "빼빼로",
+      "calories": 510,
+      "keywords": [
+        "빼빼로",
+        "pepero"
+      ]
+    },
+    {
+      "barcode": "8899110000145",
+      "name": "에이스",
+      "calories": 485,
+      "keywords": [
+        "에이스",
+        "ace cracker"
+      ]
+    },
+    {
+      "barcode": "8899110000152",
+      "name": "프링글스 오리지널",
+      "calories": 536,
+      "keywords": [
+        "프링글스",
+        "pringles"
+      ]
+    },
+    {
+      "barcode": "8899110000169",
+      "name": "오예스",
+      "calories": 470,
+      "keywords": [
+        "오예스",
+        "cake snack"
+      ]
+    },
+    {
+      "barcode": "8899110000176",
+      "name": "몽쉘",
+      "calories": 455,
+      "keywords": [
+        "몽쉘",
+        "mon cher"
+      ]
+    },
+    {
+      "barcode": "8899110000183",
+      "name": "칸쵸",
+      "calories": 500,
+      "keywords": [
+        "칸쵸",
+        "kancho"
+      ]
+    },
+    {
+      "barcode": "8899110000190",
+      "name": "카스타드",
+      "calories": 430,
+      "keywords": [
+        "카스타드",
+        "custard cake"
+      ]
+    },
+    {
+      "barcode": "8899110000206",
+      "name": "비타500",
+      "calories": 90,
+      "keywords": [
+        "비타500",
+        "vita500"
+      ]
+    },
+    {
+      "barcode": "8899110000213",
+      "name": "포카리스웨트",
+      "calories": 120,
+      "keywords": [
+        "포카리스웨트",
+        "pocari sweat"
+      ]
+    },
+    {
+      "barcode": "8899110000220",
+      "name": "게토레이 레몬",
+      "calories": 110,
+      "keywords": [
+        "게토레이",
+        "gatorade"
+      ]
+    },
+    {
+      "barcode": "8899110000237",
+      "name": "밀키스",
+      "calories": 140,
+      "keywords": [
+        "밀키스",
+        "milkis"
+      ]
+    },
+    {
+      "barcode": "8899110000244",
+      "name": "칠성사이다",
+      "calories": 145,
+      "keywords": [
+        "칠성사이다",
+        "cider"
+      ]
+    },
+    {
+      "barcode": "8899110000251",
+      "name": "펩시콜라 355ml",
+      "calories": 155,
+      "keywords": [
+        "펩시",
+        "pepsi cola"
+      ]
+    },
+    {
+      "barcode": "8899110000268",
+      "name": "환타 오렌지",
+      "calories": 160,
+      "keywords": [
+        "환타",
+        "fanta orange"
+      ]
+    },
+    {
+      "barcode": "8899110000275",
+      "name": "트레비 레몬",
+      "calories": 0,
+      "keywords": [
+        "트레비",
+        "sparkling water"
+      ]
+    },
+    {
+      "barcode": "8899110000282",
+      "name": "삼다수 500ml",
+      "calories": 0,
+      "keywords": [
+        "삼다수",
+        "water"
+      ]
+    },
+    {
+      "barcode": "8899110000299",
+      "name": "바나나우유",
+      "calories": 195,
+      "keywords": [
+        "바나나우유",
+        "banana milk"
+      ]
+    },
+    {
+      "barcode": "8899110000305",
+      "name": "초코우유",
+      "calories": 210,
+      "keywords": [
+        "초코우유",
+        "chocolate milk"
+      ]
+    },
+    {
+      "barcode": "8899110000312",
+      "name": "딸기우유",
+      "calories": 205,
+      "keywords": [
+        "딸기우유",
+        "strawberry milk"
+      ]
+    },
+    {
+      "barcode": "8899110000329",
+      "name": "서울우유 흰우유",
+      "calories": 165,
+      "keywords": [
+        "서울우유",
+        "milk"
+      ]
+    },
+    {
+      "barcode": "8899110000336",
+      "name": "요플레 오리지널",
+      "calories": 120,
+      "keywords": [
+        "요플레",
+        "yoplait"
+      ]
+    },
+    {
+      "barcode": "8899110000343",
+      "name": "불닭볶음면",
+      "calories": 530,
+      "keywords": [
+        "불닭볶음면",
+        "buldak"
+      ]
+    },
+    {
+      "barcode": "8899110000350",
+      "name": "진라면 매운맛",
+      "calories": 500,
+      "keywords": [
+        "진라면",
+        "spicy jin ramen"
+      ]
+    },
+    {
+      "barcode": "8899110000367",
+      "name": "진라면 순한맛",
+      "calories": 490,
+      "keywords": [
+        "진라면",
+        "mild jin ramen"
+      ]
+    },
+    {
+      "barcode": "8899110000374",
+      "name": "너구리",
+      "calories": 510,
+      "keywords": [
+        "너구리",
+        "neoguri"
+      ]
+    },
+    {
+      "barcode": "8899110000381",
+      "name": "안성탕면",
+      "calories": 500,
+      "keywords": [
+        "안성탕면",
+        "ansungtangmyun"
+      ]
+    },
+    {
+      "barcode": "8899110000398",
+      "name": "팔도비빔면",
+      "calories": 530,
+      "keywords": [
+        "팔도비빔면",
+        "bibim myun"
+      ]
+    },
+    {
+      "barcode": "8899110000404",
+      "name": "컵누들 매콤한맛",
+      "calories": 120,
+      "keywords": [
+        "컵누들",
+        "cup noodle"
+      ]
+    },
+    {
+      "barcode": "8899110000411",
+      "name": "햇반 백미",
+      "calories": 300,
+      "keywords": [
+        "햇반",
+        "cooked rice"
+      ]
+    },
+    {
+      "barcode": "8899110000428",
+      "name": "햇반 흑미밥",
+      "calories": 305,
+      "keywords": [
+        "햇반",
+        "black rice"
+      ]
+    },
+    {
+      "barcode": "8899110000435",
+      "name": "오뚜기밥",
+      "calories": 295,
+      "keywords": [
+        "오뚜기밥",
+        "ottogi rice"
+      ]
+    },
+    {
+      "barcode": "8899110000442",
+      "name": "참치캔 고추",
+      "calories": 210,
+      "keywords": [
+        "참치캔",
+        "spicy tuna"
+      ]
+    },
+    {
+      "barcode": "8899110000459",
+      "name": "참치캔 마일드",
+      "calories": 200,
+      "keywords": [
+        "참치캔",
+        "mild tuna"
+      ]
+    },
+    {
+      "barcode": "8899110000466",
+      "name": "스팸 클래식",
+      "calories": 340,
+      "keywords": [
+        "스팸",
+        "spam classic"
+      ]
+    },
+    {
+      "barcode": "8899110000473",
+      "name": "리챔 오리지널",
+      "calories": 320,
+      "keywords": [
+        "리챔",
+        "ham can"
+      ]
+    },
+    {
+      "barcode": "8899110000480",
+      "name": "고구마말랭이",
+      "calories": 320,
+      "keywords": [
+        "고구마말랭이",
+        "dried sweet potato"
+      ]
+    },
+    {
+      "barcode": "8899110000497",
+      "name": "견과믹스",
+      "calories": 580,
+      "keywords": [
+        "견과믹스",
+        "mixed nuts"
+      ]
+    },
+    {
+      "barcode": "8899110000503",
+      "name": "프로틴바 초코",
+      "calories": 390,
+      "keywords": [
+        "프로틴바",
+        "protein bar"
+      ]
+    },
+    {
+      "barcode": "8899110000510",
+      "name": "에너지바 견과",
+      "calories": 410,
+      "keywords": [
+        "에너지바",
+        "energy bar"
+      ]
+    },
+    {
+      "barcode": "8899110000527",
+      "name": "요거트 스낵",
+      "calories": 360,
+      "keywords": [
+        "요거트 스낵",
+        "yogurt snack"
+      ]
+    },
+    {
+      "barcode": "8899110000534",
+      "name": "치즈스틱 스낵",
+      "calories": 520,
+      "keywords": [
+        "치즈스틱",
+        "cheese stick snack"
+      ]
+    },
+    {
+      "barcode": "8899110000541",
+      "name": "아몬드 브리즈",
+      "calories": 45,
+      "keywords": [
+        "아몬드 브리즈",
+        "almond breeze"
+      ]
+    },
+    {
+      "barcode": "8899110000558",
+      "name": "두유 검은콩",
+      "calories": 140,
+      "keywords": [
+        "두유",
+        "black bean soy milk"
+      ]
+    },
+    {
+      "barcode": "8899110000565",
+      "name": "오트밀 컵",
+      "calories": 250,
+      "keywords": [
+        "오트밀",
+        "oatmeal cup"
+      ]
+    },
+    {
+      "barcode": "8899110000572",
+      "name": "시리얼 콘푸로스트",
+      "calories": 380,
+      "keywords": [
+        "콘푸로스트",
+        "cereal"
+      ]
+    },
+    {
+      "barcode": "8899110000589",
+      "name": "그래놀라바",
+      "calories": 420,
+      "keywords": [
+        "그래놀라바",
+        "granola bar"
+      ]
+    },
+    {
+      "barcode": "8899110000596",
+      "name": "젤리 포도",
+      "calories": 310,
+      "keywords": [
+        "젤리",
+        "grape jelly"
+      ]
+    },
+    {
+      "barcode": "8899110000602",
+      "name": "젤리 복숭아",
+      "calories": 300,
+      "keywords": [
+        "젤리",
+        "peach jelly"
+      ]
+    },
+    {
+      "barcode": "8899110000619",
+      "name": "초코바",
+      "calories": 510,
+      "keywords": [
+        "초코바",
+        "chocolate bar"
+      ]
+    },
+    {
+      "barcode": "8899110000626",
+      "name": "쿠키앤크림 아이스크림바",
+      "calories": 270,
+      "keywords": [
+        "cookies and cream",
+        "ice cream bar"
+      ]
+    }
+  ]
+}
